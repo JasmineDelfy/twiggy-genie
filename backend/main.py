@@ -31,6 +31,7 @@ app.include_router(cart_router)
 app.include_router(orders_router)
 
 Base.metadata.create_all(bind=engine)
+import seed_data
 
 
 @app.get("/")
