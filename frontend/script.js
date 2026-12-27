@@ -1,5 +1,5 @@
 
-const API_URL = "http://127.0.0.1:8000";
+const API_URL = "https://twiggy-genie-i5ka.onrender.com";
 
 // Load restaurants from backend
 async function loadRestaurants() {
